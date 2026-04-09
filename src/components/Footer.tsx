@@ -9,7 +9,7 @@ export default function Footer() {
             © {new Date().getFullYear()} ML Portfolio. All rights reserved.
           </p>
           <p className="text-sm flex items-center">
-            Made with <Heart size={16} className="mx-2 text-nepal-crimson" fill="currentColor" /> using React & Tailwind CSS
+            Made with <Heart size={16} className="mx-2 text-nepal-crimson" fill="currentColor" /> Love
           </p>
         </div>
       </div>

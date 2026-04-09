@@ -35,17 +35,17 @@ export default function Hero() {
               View Projects
             </a>
           </div>
-          <div className="flex justify-center space-x-6">
-            <a href="https://github.com" target="_blank" rel="noopener noreferrer" className="hover:text-sunset-gold transition-colors duration-300">
-              <Github size={32} />
-            </a>
-            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" className="hover:text-sunset-gold transition-colors duration-300">
+             <div className="flex justify-center space-x-6">
+           <a href="https://github.com/pdlranjit" target="_blank" rel="noopener noreferrer" className="hover:text-sunset-gold transition-colors duration-300">
+            <Github size={32} />
+           </a>
+           <a href="https://linkedin.com/in/ranjitdamase" target="_blank" rel="noopener noreferrer" className="hover:text-sunset-gold transition-colors duration-300">
               <Linkedin size={32} />
-            </a>
-            <a href="mailto:example@email.com" className="hover:text-sunset-gold transition-colors duration-300">
+             </a>
+             <a href="mailto:ranjitdamase@gmail.com" className="hover:text-sunset-gold transition-colors duration-300">
               <Mail size={32} />
             </a>
-          </div>
+              </div>
         </div>
       </div>
     </section>

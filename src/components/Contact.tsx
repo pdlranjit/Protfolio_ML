@@ -69,7 +69,7 @@ export default function Contact() {
                   </div>
                   <div>
                     <p className="text-sm text-gray-600">Location</p>
-                    <p className="text-charcoal-gray font-medium">Butwal, Nepal</p>
+                    <p className="text-charcoal-gray font-medium">Kathmandu, Nepal</p>
                   </div>
                 </div>
               </div>

@@ -9,7 +9,14 @@ export default function Hero() {
             <img
               src="/ml_image.jpg"
               alt="Ranjit Damase"
-              className="w-32 h-32 md:w-40 md:h-40 rounded-full border-4 border-sunset-gold shadow-lg object-cover"
+                  className="
+    w-64 h-64
+    rounded-full
+    object-cover
+    object-top
+    border-4 border-yellow-400
+    shadow-2xl
+  "
             />
           </div>
           <h1 className="text-5xl md:text-6xl font-bold mb-2 animate-fade-in">

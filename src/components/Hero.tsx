@@ -7,7 +7,7 @@ export default function Hero() {
         <div className="max-w-4xl mx-auto text-center">
           <div className="mb-8 flex justify-center">
             <img
-              src="/WhatsApp_Image_2025-03-13_at_09.50.34_a5b91cc5.jpg"
+              src="/ml_image.jpg"
               alt="Ranjit Damase"
               className="w-32 h-32 md:w-40 md:h-40 rounded-full border-4 border-sunset-gold shadow-lg object-cover"
             />
